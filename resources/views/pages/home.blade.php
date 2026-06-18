@@ -33,7 +33,7 @@
             Authentic Italian Flavors, Premium<br>Quality, Friendly Prices.
         </p>
         <p class="font-[Roboto] text-[13px] font-light text-[#cccccc] leading-[1.9] ml-[100px]">
-            Experience the deliciousness of pizza<br>
+            test saja ini<br>
             with fresh ingredients, melted<br>
             mozzarella cheese, and dough made<br>
             daily.
